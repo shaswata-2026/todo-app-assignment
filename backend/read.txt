@@ -1,0 +1,32 @@
+Task 1 : Task Management App - 120 mins - In live Session
+
+This covers React fundamentals, API design, state management, database modelling, validation, and clean code.
+Requirements
+Backend (Node + Express)
+• Create REST APIs
+• Store data in memory (or SQLite if preferred)
+• Endpoints:
+• GET /tasks
+• POST /tasks
+• PATCH /tasks/:id
+• DELETE /tasks/:id
+Task model
+{
+"id":1,
+"title":"Learn React",
+"status":"todo",
+"priority":"high",
+"createdAt":""
+}
+Frontend (React)
+• Display task list
+• Create task
+• Mark complete
+• Delete task
+• Filter by status
+• Sort by priority or date
+Bonus
+• Search
+• Optimistic updates
+• Loading states
+Error handling
