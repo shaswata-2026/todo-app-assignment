@@ -47,7 +47,7 @@ task-manager/
 │   │   ├── App.jsx
 │   │   ├── main.jsx
 │   │   └── index.css
-│   ├── .env.example
+│   ├── .env
 │   ├── package.json
 │   └── vite.config.js
 │
@@ -58,7 +58,7 @@ task-manager/
 │   │   ├── models/
 │   │   ├── routes/
 │   │   └── server.js
-│   ├── .env.example
+│   ├── .env
 │   └── package.json
 │
 └── README.md
