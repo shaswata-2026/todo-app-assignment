@@ -202,4 +202,4 @@ The application follows a simple frontend-backend architecture:
 
 ---
 
-Built as a full-stack development project to demonstrate React.js, Node.js, Express.js, REST API development, and frontend-backend integration.
+
